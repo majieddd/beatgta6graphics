@@ -253,7 +253,7 @@ cv.forEach(v=>v.addEventListener('play',()=>cv.forEach(o=>o!==v&&o.pause())));
 const look=()=>document.querySelector('[data-look=b]').getAttribute('aria-pressed')=='true'?'b':'a';
 document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{cv.forEach(v=>v.pause());const k=b.dataset.k||(b.classList.contains('tv')?look():'a');dv.src='media/n'+b.dataset.v+(k=='b'?'_graphic':'_context')+'.mp4?5';d.showModal();dv.play().catch(()=>{})});
 d.addEventListener('close',()=>dv.pause());d.addEventListener('click',e=>{if(e.target===d)d.close()});
-const gv=[...document.querySelectorAll('.grid video')],pa=document.getElementById('pa');let playing=true;
+const gv=[...document.querySelectorAll('.tile video')],pa=document.getElementById('pa');let playing=true;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&playing)e.target.play().catch(()=>{});else e.target.pause()}),{threshold:.15});
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){playing=false;pa.textContent='Play all'}
 gv.forEach(v=>io.observe(v));
