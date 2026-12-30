@@ -1,170 +1,170 @@
 ﻿"Start at (current cut, 29.97 drop-frame)",Start at once the 4 drone inserts are in,Length (s),Suggested track,Kind,Use or spare,Graphic,What it does here,File
-00:00:44;15,00:00:44;15,3.24,V2,Drone shot,use,Challenge 1: the swamp camp,"Lay over. Fills the empty gap at 0:44, as everyone lands to rescue Donny",DRONE_D7_0m44s_Swamp-camp.mov
-00:01:02;18,00:01:02;18,0.50,V8,Icon swipe,use,Swipe to Kat,Quick change of player,SWIPE_KAT.mov
-00:01:32;29,00:01:32;29,0.50,V8,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
-00:01:42;29,00:01:42;29,3.14,V5,Placement,spare,Alan reaches the plane 3rd,Spare: the next one is 11 seconds later and says more,PLACE_C1A_1m43s_ALAN_3rd.mov
-00:01:56;27,00:01:56;27,3.37,V5,Placement,use,"Alex is 5th, one spot left",Sets up the last fight: Kat or Bates,PLACE_C1B_1m57s_ALEX_5th_one-spot-left.mov
-00:02:08;04,00:02:08;04,0.50,V8,Icon swipe,use,Swipe to Bates,Quick change of player,SWIPE_BATES.mov
-00:02:20;18,00:02:20;18,2.54,V7,Elimination,spare,Bates knocked off the ladder,Spare: the Challenge 1 placement ladder already shows Bates going out,EL1_BATES_2m21s_ladder.mov
-00:02:20;22,00:02:20;22,4.84,V5,Placement,use,Final: Bates is last,"For the 2:22 placement note. It shows the full order, then the big X lands on Bates",PLACE_C1C_2m20s_FINAL_Bates-last.mov
-00:02:22;24,00:02:22;24,2.10,V7,Elimination,use,Big X on Bates,Lands on the person,EL1_BATES_2m22s_big-X.mov
-00:02:32;02,00:02:32;02,3.87,V2,Full-screen map,use,Chapter 1: the Keys,Shows where all six start in Chapter 1,MAP_M1_2m32s_CHAPTER-1_Key-Lento.mov
-00:02:35;28,00:02:35;28,4.04,V2,Drone shot (insert),use,Chapter 1: Key Lento,Insert. Goes straight after the Chapter 1 map,DRONE_D1_2m35s_Key-Lento.mov
-00:02:40;16,00:02:44;17,2.34,V5,Money ladder,spare,Alan goes 3rd to 1st,Spare: the +$47 pickup already shows this money,ML01_ALAN_2m40s_3rd-to-1st.mov
-00:02:40;22,00:02:44;23,0.80,V6,Money pickup,use,Alan +$47,Cash on the porch,CASH_P01_2m40s_ALAN_+47.mov
-00:02:46;29,00:02:51;00,1.03,V6,Money pickup,spare,Shawn +$15,Spare: only 6 seconds from the +$47 pickup,CASH_P02_2m47s_SHAWN_+15.mov
-00:02:53;23,00:02:57;24,3.00,V5,Money ladder,spare,Tanner goes 3rd to 1st,Spare: the +$400 pickup already shows this money,ML02_TANNER_2m54s_3rd-to-1st.mov
-00:02:54;03,00:02:58;04,1.13,V6,Money pickup,use,Tanner +$400,Gold doubloons,CASH_P03_2m54s_TANNER_+400.mov
-00:03:01;19,00:03:05;20,3.04,V8,Unlock,use,Alex unlocks Brian,Alex has someone to sell to,MAP_U1_3m01s_UNLOCK_Brian-the-buyer.mov
-00:03:02;20,00:03:06;21,2.30,V6,Money pickup,spare,Alex +$480,Spare: the Brian unlock covers the screen here,CASH_P04_3m02s_ALEX_+480.mov
-00:03:04;20,00:03:08;21,3.00,V5,Money ladder,use,Alex goes 5th to 1st,Where the money puts them,ML03_ALEX_3m05s_5th-to-1st.mov
-00:03:04;28,00:03:08;29,1.47,V6,Money pickup,use,"Alex +$10,160",The whole whale stash,CASH_P05_3m04s_ALEX_+10160.mov
-00:03:24;13,00:03:28;14,2.17,V6,Money pickup,use,Alex +$31,Two wallets,CASH_P06_3m24s_ALEX_+31.mov
-00:03:38;25,00:03:42;26,3.00,V5,Money ladder,spare,Alan stays 4th,Spare: the +$54 pickup already shows this money,ML04_ALAN_3m39s_stays-4th.mov
-00:03:39;17,00:03:43;18,1.23,V6,Money pickup,use,Alan +$54,Car park cash,CASH_P07_3m39s_ALAN_+54.mov
-00:03:44;14,00:03:48;15,1.94,V8,Map switch,use,Alan to Shawn,From the Key Lento strip to Henry J Edwards Airport in Watson Bay,SWITCH_T1_3m45s_ALAN-to-SHAWN.mov
-00:03:56;19,00:04:00;22,0.87,V6,Money pickup,use,Shawn +$21,Garage cash,CASH_P08_3m56s_SHAWN_+21.mov
-00:04:03;02,00:04:07;03,3.00,V5,Money ladder,use,Kat goes 5th to 2nd,Where the money puts them,ML05_KAT_4m03s_5th-to-2nd.mov
-00:04:07;02,00:04:11;03,1.20,V6,Money pickup,use,Kat +$27,Drug lab cash,CASH_P10_4m07s_KAT_+27.mov
-00:04:23;22,00:04:27;23,1.13,V6,Money pickup,use,Tanner +$45,Yard cash,CASH_P11_4m23s_TANNER_+45.mov
-00:04:29;03,00:04:33;04,1.17,V6,Money pickup,spare,Tanner +$45,Spare: only 5 seconds from the +$45 pickup,CASH_P12_4m29s_TANNER_+45.mov
-00:04:29;10,00:04:33;11,3.04,V5,Money ladder,spare,Tanner stays 3rd,Spare: only 6 seconds from the +$45 pickup,ML06_TANNER_4m29s_stays-3rd.mov
-00:04:33;14,00:04:37;15,0.50,V8,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
-00:04:53;20,00:04:57;21,1.13,V6,Money pickup,spare,Alex +$6,Spare: a small amount next to the bigger ones,CASH_P13_4m53s_ALEX_+6.mov
-00:04:55;09,00:04:59;10,0.50,V8,Icon swipe,use,Swipe to Shawn,Quick change of player,SWIPE_SHAWN.mov
-00:05:08;27,00:05:12;28,1.23,V6,Money pickup,use,Alan +$15,Knife fight cash,CASH_P14_5m08s_ALAN_+15.mov
-00:05:21;08,00:05:25;09,2.27,V6,Money pickup,use,Alex +$300,Lab product,CASH_P16_5m21s_ALEX_+300.mov
-00:05:41;21,00:05:45;22,1.94,V8,Map switch,use,Alan to Shawn,From Key Lento to the swamp at Gullet Marsh,SWITCH_T2_5m42s_ALAN-to-SHAWN.mov
-00:05:41;23,00:05:45;24,0.97,V6,Money pickup,spare,Alan +$20,Spare: the map switch to Shawn starts here,CASH_P17_5m41s_ALAN_+20.mov
-00:06:01;19,00:06:05;20,1.23,V6,Money pickup,use,Shawn +$39,Burnt cabin cash,CASH_P18_6m01s_SHAWN_+39.mov
-00:06:07;20,00:06:11;21,1.23,V6,Money pickup,spare,Shawn +$56,Spare: only 6 seconds from the +$39 pickup,CASH_P19_6m07s_SHAWN_+56.mov
-00:06:17;08,00:06:21;09,2.37,V5,Money ladder,use,Shawn goes 4th to 2nd,Where the money puts them,ML07_SHAWN_6m17s_4th-to-2nd.mov
-00:06:17;20,00:06:21;21,0.53,V6,Money pickup,use,Shawn +$400,Find in the ashes,CASH_P20_6m17s_SHAWN_+400.mov
-00:06:40;02,00:06:44;03,0.97,V6,Money pickup,use,Alan +$150,Music room cash,CASH_P21_6m40s_ALAN_+150.mov
-00:06:40;25,00:06:44;26,2.84,V5,Money ladder,spare,Alan stays 5th,Spare: the +$150 pickup already shows this money,ML08_ALAN_6m41s_stays-5th.mov
-00:07:09;18,00:07:13;19,3.20,V5,Money ladder,use,Everyone drops to $0,Resets every total after the fire,ML09_EVERYONE_7m09s_wiped-to-0.mov
-00:07:42;07,00:07:46;08,5.41,V2,Full-screen map,use,Challenge 2: the military base,Shows how far the military base is and what’s at stake,MAP_M2_7m42s_CHALLENGE-2_Air-base.mov
-00:07:47;19,00:07:51;20,4.04,V2,Drone shot,use,Challenge 2: the military base,Lay over. Everyone sprints for the jets,DRONE_D2_7m47s_Military-base.mov
-00:08:05;18,00:08:09;19,0.50,V8,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
-00:08:26;20,00:08:30;21,0.50,V8,Icon swipe,use,Swipe to Logan,Quick change of player,SWIPE_LOGAN.mov
-00:08:50;23,00:08:54;24,2.00,V5,Money ladder,use,Logan goes 2nd to 6th,Where the money puts them,ML10_LOGAN_8m51s_2nd-to-6th.mov
-00:09:07;21,00:09:11;22,2.24,V5,Money ladder,use,Alan goes 2nd to 6th,Where the money puts them,ML10a_ALAN_9m08s_2nd-to-6th.mov
-00:09:10;18,00:09:14;19,3.10,V5,Placement,use,Shawn gets the first jet,"The first name goes up, and five players are left chasing four safe spots",PLACE_C2A_9m11s_SHAWN_1st.mov
-00:09:30;05,00:09:34;06,3.04,V5,Money ladder,spare,Kat goes 2nd to 6th,Spare: only 4 seconds before the next money loss ladder,ML10b_KAT_9m30s_2nd-to-6th.mov
-00:09:37;20,00:09:41;21,3.00,V5,Money ladder,use,Alex goes 1st to 6th,Where the money puts them,ML10c_ALEX_9m38s_1st-to-6th.mov
-00:09:59;05,00:10:03;06,2.20,V5,Money ladder,use,Logan goes 1st to 6th,Where the money puts them,ML10d_LOGAN_9m59s_1st-to-6th.mov
-00:10:17;25,00:10:21;26,4.00,V5,Placement,use,"Final: Kat 5th, Logan last","Kat gets away, which leaves Logan last and out",PLACE_C2B_10m18s_FINAL_Kat-5th_Logan-last.mov
-00:10:24;02,00:10:28;03,2.10,V7,Elimination,use,Big X on Logan,Lands on the person,EL2_LOGAN_10m24s_big-X.mov
-00:10:26;04,00:10:30;05,5.84,V2,Full-screen map,use,Chapter 2: Port Gellhorn,Unlocks Port Gellhorn and shows where all five are,MAP_M3_10m26s_CHAPTER-2_Port-Gellhorn.mov
-00:10:26;13,00:10:30;14,3.14,V7,Elimination,spare,Logan knocked off the ladder,Spare: covers the start of the Chapter 2 map,EL2_LOGAN_10m27s_ladder.mov
-00:10:31;29,00:10:36;00,4.04,V2,Drone shot (insert),use,Chapter 2: Port Gellhorn,Insert. Goes straight after the Chapter 2 map,DRONE_D3_10m32s_Port-Gellhorn.mov
-00:10:37;06,00:10:45;08,3.70,V6,Money pickup,use,Shawn +$274,Thrift store hold-up,CASH_P22_10m37s_SHAWN_+274.mov
-00:10:38;27,00:10:46;29,2.44,V5,Money ladder,spare,Shawn goes 2nd to 1st,Spare: the +$274 pickup already shows this money,ML11_SHAWN_10m39s_2nd-to-1st.mov
-00:10:46;27,00:10:54;29,2.57,V5,Money ladder,spare,Tanner goes 4th to 1st,Spare: runs into the switch to Alan,ML12_TANNER_10m47s_4th-to-1st.mov
-00:10:47;06,00:10:55;08,1.27,V6,Money pickup,use,Tanner +$500,Paid 500,CASH_P23_10m47s_TANNER_+500.mov
-00:10:48;14,00:10:56;16,1.94,V8,Map switch,use,Tanner to Alan,From Kyle’s farm to The Thirsty Wolf biker bar,SWITCH_T3_10m49s_TANNER-to-ALAN.mov
-00:11:01;27,00:11:09;29,1.87,V6,Money pickup,use,Alan +$220,Bar till,CASH_P24_11m01s_ALAN_+220.mov
-00:11:03;26,00:11:11;28,3.34,V6,Money pickup,use,"Alan +$4,400",Crystal on the table,CASH_P25_11m03s_ALAN_+4400.mov
-00:11:08;13,00:11:16;15,2.57,V6,Money pickup,spare,Alan +$298,"Spare: only 5 seconds from the +$4,400 pickup",CASH_P26_11m08s_ALAN_+298.mov
-00:11:17;07,00:11:25;09,3.00,V5,Money ladder,use,Alan goes 5th to 1st,Where the money puts them,ML13_ALAN_11m17s_5th-to-1st.mov
-00:11:31;24,00:11:39;26,1.23,V6,Money pickup,spare,Tanner +$38,Spare: a small amount next to the bigger ones,CASH_P27_11m31s_TANNER_+38.mov
-00:11:34;24,00:11:42;26,0.50,V8,Icon swipe,use,Swipe to Shawn,Quick change of player,SWIPE_SHAWN.mov
-00:11:53;28,00:12:02;02,3.97,V8,Unlock,use,Tanner unlocks Moses,Tanner can sell stolen cars,MAP_U2_11m53s_UNLOCK_Moses-the-car-dealer.mov
-00:12:04;01,00:12:12;03,1.47,V6,Money pickup,use,"Tanner +$1,400",'95 Hellion sold,CASH_P28_12m04s_TANNER_+1400.mov
-00:12:13;29,00:12:22;01,2.50,V5,Money ladder,spare,Tanner stays 2nd,"Spare: only 10 seconds from the +$1,400 pickup",ML14_TANNER_12m14s_stays-2nd.mov
-00:12:14;26,00:12:22;28,1.23,V6,Money pickup,spare,"Tanner +$1,400",Spare: only 10 seconds from the +$420 pickup,CASH_P29_12m14s_TANNER_+1400.mov
-00:12:24;24,00:12:32;26,3.07,V6,Money pickup,use,Alan +$420,Pawn shop jewelry,CASH_P30_12m24s_ALAN_+420.mov
-00:12:31;17,00:12:39;19,1.90,V6,Money pickup,spare,Alan +$172,Spare: only 7 seconds from the +$420 pickup,CASH_P31_12m31s_ALAN_+172.mov
-00:12:36;04,00:12:44;06,3.00,V6,Money pickup,spare,Alan +$610,Spare: only 11 seconds from the +$420 pickup,CASH_P32_12m36s_ALAN_+610.mov
-00:12:47;15,00:12:55;17,4.04,V6,Money pickup,use,"Alan +$1,665",Pawn shop safe,CASH_P33_12m47s_ALAN_+1665.mov
-00:13:05;08,00:13:13;10,3.00,V5,Money ladder,use,Alan stays 1st,Where the money puts them,ML15_ALAN_13m05s_stays-1st.mov
-00:13:13;28,00:13:22;00,1.94,V8,Map switch,use,Alan to Tanner,From the pawn shop in Port Gellhorn to Moses’ next car,SWITCH_T4_13m14s_ALAN-to-TANNER.mov
-00:13:34;28,00:13:43;00,1.40,V6,Money pickup,use,"Tanner +$1,500",'85 Futo sold,CASH_P34_13m34s_TANNER_+1500.mov
-00:13:46;07,00:13:54;09,2.07,V5,Money ladder,spare,Tanner stays 2nd,"Spare: only 11 seconds from the +$1,500 pickup",ML16_TANNER_13m46s_stays-2nd.mov
-00:13:46;27,00:13:54;29,1.17,V6,Money pickup,spare,"Tanner +$1,500","Spare: only 12 seconds from the +$1,500 pickup",CASH_P35_13m46s_TANNER_+1500.mov
-00:13:53;15,00:14:01;19,1.03,V6,Money pickup,spare,Alan +$89,"Spare: only 6 seconds from the +$5,250 pickup",CASH_P36_13m53s_ALAN_+89.mov
-00:13:57;20,00:14:05;24,1.03,V6,Money pickup,spare,Alan +$293,"Spare: only 2 seconds from the +$5,250 pickup",CASH_P37_13m57s_ALAN_+293.mov
-00:13:59;14,00:14:07;18,4.00,V6,Money pickup,use,"Alan +$5,250",Pills on the desk,CASH_P38_13m59s_ALAN_+5250.mov
-00:14:05;04,00:14:13;06,3.50,V6,Money pickup,spare,"Alan +$3,000","Spare: only 6 seconds from the +$5,250 pickup",CASH_P39_14m05s_ALAN_+3000.mov
-00:14:10;04,00:14:18;06,2.24,V6,Money pickup,spare,"Alan +$1,800","Spare: only 4 seconds from the +$9,450 pickup",CASH_P40_14m10s_ALAN_+1800.mov
-00:14:14;09,00:14:22;11,8.84,V6,Money pickup,use,"Alan +$9,450",The pill table,CASH_P41_14m14s_ALAN_+9450.mov
-00:14:32;02,00:14:40;04,2.74,V6,Money pickup,use,"Alan +$5,435",Stash house safe,CASH_P42_14m32s_ALAN_+5435.mov
-00:14:33;01,00:14:41;03,3.00,V5,Money ladder,use,Alan stays 1st,Where the money puts them,ML17_ALAN_14m33s_stays-1st.mov
-00:14:36;12,00:14:44;14,6.01,V2,Full-screen map,use,Challenge 3: six stars,Explains the six star rules over the empty gap,MAP_M9_14m36s_CHALLENGE-3_Six-stars.mov
-00:15:14;02,00:15:22;04,1.94,V8,Map switch,use,Alan to Kat,From sea to the speedway in Hamlet,SWITCH_T5_15m15s_ALAN-to-KAT.mov
-00:15:44;09,00:15:52;11,0.50,V8,Icon swipe,use,Swipe to Tanner,Quick change of player,SWIPE_TANNER.mov
-00:16:11;28,00:16:20;00,0.50,V8,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
-00:16:34;02,00:16:42;04,3.17,V5,Placement,use,Kat is wasted first,Four left alive,PLACE_C3A_16m34s_KAT_5th.mov
-00:16:44;26,00:16:52;28,0.50,V8,Icon swipe,use,Swipe to Tanner,Quick change of player,SWIPE_TANNER.mov
-00:17:03;12,00:17:11;14,2.94,V5,Placement,spare,Alan is wasted,Spare: the next placement ladder is 24 seconds later and says more,PLACE_C3B_17m03s_ALAN_4th.mov
-00:17:06;07,00:17:14;09,1.94,V8,Map switch,use,Shawn to Alex,From Key Lento to the military base on Goose Key,SWITCH_T6_17m07s_SHAWN-to-ALEX.mov
-00:17:19;10,00:17:27;12,0.50,V8,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
-00:17:30;02,00:17:38;04,3.30,V5,Placement,use,"Alex is wasted, two left",Down to Shawn against Tanner,PLACE_C3C_17m30s_ALEX_3rd_final-two.mov
-00:17:59;00,00:18:07;04,0.50,V8,Icon swipe,use,Swipe to Shawn,Quick change of player,SWIPE_SHAWN.mov
-00:18:07;12,00:18:15;14,4.87,V5,Placement,use,Final: Tanner wins,"Shawn is wasted, so Tanner gets to vote someone out",PLACE_C3D_18m07s_FINAL_Tanner-wins.mov
-00:18:41;24,00:18:49;26,2.10,V7,Elimination,use,Big X on Shawn,Lands on the person,EL3_SHAWN_18m41s_big-X.mov
-00:19:01;10,00:19:09;12,7.14,V2,Full-screen map,use,Chapter 3: Vice City,Unlocks Vice City and shows where all four are,MAP_M4_19m01s_CHAPTER-3_Vice-City.mov
-00:19:01;15,00:19:09;17,3.14,V7,Elimination,spare,Shawn knocked off the ladder,Spare: covers the title of the Chapter 3 map,EL3_SHAWN_19m02s_ladder.mov
-00:19:08;14,00:19:16;16,4.04,V2,Drone shot (insert),use,Chapter 3: Vice City,Insert. Goes straight after the Chapter 3 map,DRONE_D4_19m08s_Beach-city.mov
-00:19:18;01,00:19:30;04,1.94,V8,Map switch,use,Alan to Kat,From the jewelry store in Vice City to Port Gellhorn,SWITCH_T7_19m18s_ALAN-to-KAT.mov
-00:19:23;02,00:19:35;05,1.40,V6,Money pickup,use,"Kat +$1,300",Van sold to Moses,CASH_P43_19m23s_KAT_+1300.mov
-00:19:27;18,00:19:39;21,2.94,V5,Money ladder,spare,Alex goes 4th to 2nd,"Spare: the +$7,135 pickup already shows this money",ML18_ALEX_19m27s_4th-to-2nd.mov
-00:19:28;01,00:19:40;04,2.64,V6,Money pickup,use,"Alex +$7,135",Office safe,CASH_P44_19m28s_ALEX_+7135.mov
-00:19:31;16,00:19:43;19,1.27,V6,Money pickup,use,"Tanner +$1,500",2nd in the race,CASH_P45_19m31s_TANNER_+1500.mov
-00:19:34;24,00:19:46;27,3.14,V6,Money pickup,use,"Alan +$23,940",Vault bills,CASH_P46_19m34s_ALAN_+23940.mov
-00:19:38;00,00:19:50;03,0.50,V8,Icon swipe,use,Swipe to Tanner,Quick change of player,SWIPE_TANNER.mov
-00:19:41;18,00:19:53;21,1.33,V6,Money pickup,spare,Tanner +$750,"Spare: only 6 seconds from the +$21,250 pickup",CASH_P47_19m41s_TANNER_+750.mov
-00:19:47;11,00:19:59;14,2.97,V5,Money ladder,spare,Kat goes 4th to 2nd,"Spare: the +$21,250 pickup already shows this money",ML20_KAT_19m47s_4th-to-2nd.mov
-00:19:47;18,00:19:59;21,1.53,V6,Money pickup,use,"Kat +$21,250",Kat gets paid,CASH_P48_19m47s_KAT_+21250.mov
-00:19:55;20,00:20:07;23,1.77,V6,Money pickup,use,"Alex +$3,080",Bank counter,CASH_P49_19m55s_ALEX_+3080.mov
-00:19:57;08,00:20:09;11,2.97,V5,Money ladder,spare,Alex stays 3rd,"Spare: the +$3,080 pickup already shows this money",ML21_ALEX_19m57s_stays-3rd.mov
-00:19:59;08,00:20:11;11,1.10,V6,Money pickup,spare,"Alex +$2,700","Spare: only 2 seconds from the +$4,500 pickup",CASH_P50_19m59s_ALEX_+2700.mov
-00:20:01;12,00:20:13;15,1.53,V6,Money pickup,use,"Tanner +$4,500",1st in the race,CASH_P51_20m01s_TANNER_+4500.mov
-00:20:14;16,00:20:26;19,1.53,V6,Money pickup,use,"Alan +$1,000,000","One bag, one million",CASH_P52_20m14s_ALAN_+1000000.mov
-00:20:18;23,00:20:30;26,1.47,V6,Money pickup,use,"Alan +$2,000,000",Second bag,CASH_P53_20m18s_ALAN_+2000000.mov
-00:20:21;04,00:20:33;07,1.60,V6,Money pickup,use,"Alan +$120,000",What Alan really gets,CASH_P54_20m21s_ALAN_+120000.mov
-00:20:21;16,00:20:33;19,2.97,V5,Money ladder,use,Alan stays 1st,Where the money puts them,ML22_ALAN_20m21s_stays-1st.mov
-00:20:25;17,00:20:37;20,5.07,V2,Full-screen map,use,Challenge 4: the myth hunt,Shows the myths and who goes where first,MAP_M5_20m25s_CHALLENGE-4_Myth-hunt.mov
-00:20:32;17,00:20:44;20,4.10,V8,Unlock,spare,Alan unlocks Crab Island,Spare: the Challenge 4 map flies to the same island 2 seconds earlier,MAP_U3_20m32s_UNLOCK_Crab-Island.mov
-00:20:36;20,00:20:48;23,4.04,V2,Drone shot (insert),use,Challenge 4: Crab Island,Insert. Alan heads for the lab by boat,DRONE_D5_20m36s_Crab-Island-lab.mov
-00:21:08;26,00:21:25;00,1.94,V8,Map switch,use,Alex to Kat,"From the swamp, looking for Bigfoot to Abismo Key",SWITCH_T8_21m09s_ALEX-to-KAT.mov
-00:21:54;03,00:22:10;09,0.50,V8,Icon swipe,use,Swipe to Tanner,Quick change of player,SWIPE_TANNER.mov
-00:22:13;11,00:22:29;15,0.50,V8,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
-00:22:17;06,00:22:33;10,3.30,V5,Placement,use,Tanner’s first myth,Everyone is on the board. Tanner ties Alan and Kat,PLACE_C4A_22m17s_TANNER_first-myth.mov
-00:22:38;04,00:22:54;08,0.50,V8,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
-00:23:40;04,00:23:56;08,2.94,V5,Placement,use,Alex busts a 4th myth,Alex pulls clear while Kat and Tanner are level at the bottom,PLACE_C4B_23m40s_ALEX_4-myths.mov
-00:23:43;03,00:23:59;07,1.94,V8,Map switch,spare,Alex to Alan,Spare: only 28 seconds before the next map switch,SWITCH_T9_23m44s_ALEX-to-ALAN.mov
-00:24:11;01,00:24:27;05,1.94,V8,Map switch,use,Alan to Tanner,From the cruise ship at Port Vice City to the secret bunker south of Hamlet,SWITCH_T10_24m11s_ALAN-to-TANNER.mov
-00:24:48;12,00:25:04;18,4.50,V5,Placement,use,Final score: Kat is last,For the “SCORE GRAPHIC” note. Tanner gets a second myth and Kat drops to last,PLACE_C4C_24m48s_FINAL_Kat-last.mov
-00:25:10;04,00:25:26;08,2.10,V7,Elimination,use,Big X on Kat,Lands on the person,EL4_KAT_25m10s_big-X.mov
-00:25:12;05,00:25:28;09,3.14,V7,Elimination,spare,Kat knocked off the ladder,Spare: covers the lock on the Chapter 4 map,EL4_KAT_25m12s_ladder.mov
-00:25:12;08,00:25:28;12,11.88,V2,Full-screen map,use,Chapter 4: all of Leonida,Unlocks the rest of the map and the last three jobs,MAP_M6_25m12s_CHAPTER-4_All-of-Leonida.mov
-00:25:26;20,00:25:42;24,3.47,V8,Unlock,spare,Tanner unlocks Yasmani,Spare: only 2.5 seconds after the Chapter 4 map,MAP_U4_25m26s_UNLOCK_Yasmani-the-fence.mov
-00:25:36;19,00:25:52;23,2.97,V5,Money ladder,use,Tanner goes 3rd to 2nd,Where the money puts them,ML23_TANNER_25m37s_3rd-to-2nd.mov
-00:25:37;02,00:25:53;06,1.33,V6,Money pickup,use,"Tanner +$15,000",Necklace sold,CASH_P55_25m37s_TANNER_+15000.mov
-00:25:42;08,00:25:58;12,1.87,V6,Money pickup,use,"Alan +$14,580",One last safe,CASH_P56_25m42s_ALAN_+14580.mov
-00:25:44;27,00:26:01;03,1.94,V8,Map switch,spare,Alan to Alex,"Spare: the Chapter 4 map has just shown the same two spots, so a quick swipe does it",SWITCH_T11_25m45s_ALAN-to-ALEX.mov
-00:25:45;19,00:26:01;25,0.50,V8,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
-00:25:50;13,00:26:06;19,3.24,V6,Money pickup,use,"Alex +$10,800",Armored truck,CASH_P57_25m50s_ALEX_+10800.mov
-00:25:50;28,00:26:07;04,2.70,V5,Money ladder,spare,Alex stays 3rd,"Spare: the +$10,800 pickup already shows this money",ML24_ALEX_25m51s_stays-3rd.mov
-00:25:57;07,00:26:13;13,8.94,V2,Full-screen map,use,Challenge 5: the longest race,"Shows the start, the finish and the distance",MAP_M7_25m57s_CHALLENGE-5_Longest-race.mov
-00:26:11;16,00:26:27;20,138.40,V4,Race panel,use,Live race progress,Shows who’s winning the race the whole way,MAP_M8_26m11s_RACE_Live-progress.mov
-00:26:29;14,00:26:45;18,0.50,V8,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
-00:26:41;21,00:26:57;25,4.04,V2,Drone shot,use,Challenge 5: the longest race,"Lay over. Alan’s green car, Tanner’s black jet ski and Alex’s white floatplane side by side, matching the vehicles in the cut",DRONE_D6_26m41s_Longest-race.mov
-00:27:02;23,00:27:18;27,0.50,V8,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
-00:27:44;02,00:28:00;08,0.50,V8,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
-00:28:10;15,00:28:26;19,3.74,V5,Placement,spare,Alex finishes 1st,Spare: the final ladder is 16 seconds later and shows it too,PLACE_C5A_28m10s_ALEX_1st.mov
-00:28:29;20,00:28:45;24,2.50,V7,Elimination,spare,Tanner knocked off the ladder,Spare: the Challenge 5 placement ladder already shows Tanner going out,EL5_TANNER_28m30s_ladder.mov
-00:28:30;04,00:28:46;08,4.57,V5,Placement,use,Final: Tanner is out,"Alan takes 2nd and Tanner is out, just as the big X lands",PLACE_C5B_28m30s_FINAL_Tanner-last.mov
-00:28:32;01,00:28:48;05,2.10,V7,Elimination,use,Big X on Tanner,Lands on the person,EL5_TANNER_28m32s_big-X.mov
-00:28:35;17,00:28:51;21,5.64,V5,Money ladder,use,The final numbers,Who has what before the finale,ML25_EVERYONE_28m35s_final-numbers.mov
-00:29:34;08,00:29:50;12,0.50,V8,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
-00:30:15;07,00:30:31;11,3.37,V5,Placement,use,Alex gets ahead,The first check on who’s winning the finale,PLACE_F1_30m15s_ALEX_ahead.mov
-00:30:54;29,00:31:11;05,0.50,V8,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
-00:31:50;18,00:32:06;24,3.24,V5,Placement,use,Alan catches up,They’re level,PLACE_F2_31m51s_ALAN_catches-up.mov
-00:32:46;27,00:33:03;03,0.50,V8,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
-00:33:18;23,00:33:34;27,0.50,V8,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
-00:33:34;01,00:33:50;05,3.17,V5,Placement,spare,"Still tied, same mission",Spare: nothing has changed since the last one,PLACE_F3_33m34s_TIED_same-mission.mov
-00:33:53;17,00:34:09;23,3.57,V5,Placement,use,Alex pulls ahead,Breaks the tie before the last stretch,PLACE_F4_33m53s_ALEX_pulls-ahead.mov
-00:34:17;25,00:34:33;29,0.50,V8,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
-00:35:31;06,00:35:47;10,4.27,V5,Placement,use,Final: Alan finishes first,Alan is done while Alex is still playing,PLACE_F5_35m31s_FINAL_Alan-finishes-first.mov
+00:00:44;15,00:00:44;15,3.24,V11,Drone shot,use,Challenge 1: the swamp camp,"Lay over. Fills the empty gap at 0:44, as everyone lands to rescue Donny",DRONE_D7_0m44s_Swamp-camp.mov
+00:01:02;18,00:01:02;18,0.50,V17,Icon swipe,use,Swipe to Kat,Quick change of player,SWIPE_KAT.mov
+00:01:32;29,00:01:32;29,0.50,V17,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
+00:01:42;29,00:01:42;29,3.14,V14,Placement,spare,Alan reaches the plane 3rd,Spare: the next one is 11 seconds later and says more,PLACE_C1A_1m43s_ALAN_3rd.mov
+00:01:56;27,00:01:56;27,3.37,V14,Placement,use,"Alex is 5th, one spot left",Sets up the last fight: Kat or Bates,PLACE_C1B_1m57s_ALEX_5th_one-spot-left.mov
+00:02:08;04,00:02:08;04,0.50,V17,Icon swipe,use,Swipe to Bates,Quick change of player,SWIPE_BATES.mov
+00:02:20;18,00:02:20;18,2.54,V16,Elimination,spare,Bates knocked off the ladder,Spare: the Challenge 1 placement ladder already shows Bates going out,EL1_BATES_2m21s_ladder.mov
+00:02:20;22,00:02:20;22,4.84,V14,Placement,use,Final: Bates is last,"For the 2:22 placement note. It shows the full order, then the big X lands on Bates",PLACE_C1C_2m20s_FINAL_Bates-last.mov
+00:02:22;24,00:02:22;24,2.10,V16,Elimination,use,Big X on Bates,Lands on the person,EL1_BATES_2m22s_big-X.mov
+00:02:32;02,00:02:32;02,3.87,V11,Full-screen map,use,Chapter 1: the Keys,Shows where all six start in Chapter 1,MAP_M1_2m32s_CHAPTER-1_Key-Lento.mov
+00:02:35;28,00:02:35;28,4.04,V11,Drone shot (insert),use,Chapter 1: Key Lento,Insert. Goes straight after the Chapter 1 map,DRONE_D1_2m35s_Key-Lento.mov
+00:02:40;16,00:02:44;17,2.34,V14,Money ladder,spare,Alan goes 3rd to 1st,Spare: the +$47 pickup already shows this money,ML01_ALAN_2m40s_3rd-to-1st.mov
+00:02:40;22,00:02:44;23,0.80,V15,Money pickup,use,Alan +$47,Cash on the porch,CASH_P01_2m40s_ALAN_+47.mov
+00:02:46;29,00:02:51;00,1.03,V15,Money pickup,spare,Shawn +$15,Spare: only 6 seconds from the +$47 pickup,CASH_P02_2m47s_SHAWN_+15.mov
+00:02:53;23,00:02:57;24,3.00,V14,Money ladder,spare,Tanner goes 3rd to 1st,Spare: the +$400 pickup already shows this money,ML02_TANNER_2m54s_3rd-to-1st.mov
+00:02:54;03,00:02:58;04,1.13,V15,Money pickup,use,Tanner +$400,Gold doubloons,CASH_P03_2m54s_TANNER_+400.mov
+00:03:01;19,00:03:05;20,3.04,V17,Unlock,use,Alex unlocks Brian,Alex has someone to sell to,MAP_U1_3m01s_UNLOCK_Brian-the-buyer.mov
+00:03:02;20,00:03:06;21,2.30,V15,Money pickup,spare,Alex +$480,Spare: the Brian unlock covers the screen here,CASH_P04_3m02s_ALEX_+480.mov
+00:03:04;20,00:03:08;21,3.00,V14,Money ladder,use,Alex goes 5th to 1st,Where the money puts them,ML03_ALEX_3m05s_5th-to-1st.mov
+00:03:04;28,00:03:08;29,1.47,V15,Money pickup,use,"Alex +$10,160",The whole whale stash,CASH_P05_3m04s_ALEX_+10160.mov
+00:03:24;13,00:03:28;14,2.17,V15,Money pickup,use,Alex +$31,Two wallets,CASH_P06_3m24s_ALEX_+31.mov
+00:03:38;25,00:03:42;26,3.00,V14,Money ladder,spare,Alan stays 4th,Spare: the +$54 pickup already shows this money,ML04_ALAN_3m39s_stays-4th.mov
+00:03:39;17,00:03:43;18,1.23,V15,Money pickup,use,Alan +$54,Car park cash,CASH_P07_3m39s_ALAN_+54.mov
+00:03:44;14,00:03:48;15,1.94,V17,Map switch,use,Alan to Shawn,From the Key Lento strip to Henry J Edwards Airport in Watson Bay,SWITCH_T1_3m45s_ALAN-to-SHAWN.mov
+00:03:56;19,00:04:00;22,0.87,V15,Money pickup,use,Shawn +$21,Garage cash,CASH_P08_3m56s_SHAWN_+21.mov
+00:04:03;02,00:04:07;03,3.00,V14,Money ladder,use,Kat goes 5th to 2nd,Where the money puts them,ML05_KAT_4m03s_5th-to-2nd.mov
+00:04:07;02,00:04:11;03,1.20,V15,Money pickup,use,Kat +$27,Drug lab cash,CASH_P10_4m07s_KAT_+27.mov
+00:04:23;22,00:04:27;23,1.13,V15,Money pickup,use,Tanner +$45,Yard cash,CASH_P11_4m23s_TANNER_+45.mov
+00:04:29;03,00:04:33;04,1.17,V15,Money pickup,spare,Tanner +$45,Spare: only 5 seconds from the +$45 pickup,CASH_P12_4m29s_TANNER_+45.mov
+00:04:29;10,00:04:33;11,3.04,V14,Money ladder,spare,Tanner stays 3rd,Spare: only 6 seconds from the +$45 pickup,ML06_TANNER_4m29s_stays-3rd.mov
+00:04:33;14,00:04:37;15,0.50,V17,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
+00:04:53;20,00:04:57;21,1.13,V15,Money pickup,spare,Alex +$6,Spare: a small amount next to the bigger ones,CASH_P13_4m53s_ALEX_+6.mov
+00:04:55;09,00:04:59;10,0.50,V17,Icon swipe,use,Swipe to Shawn,Quick change of player,SWIPE_SHAWN.mov
+00:05:08;27,00:05:12;28,1.23,V15,Money pickup,use,Alan +$15,Knife fight cash,CASH_P14_5m08s_ALAN_+15.mov
+00:05:21;08,00:05:25;09,2.27,V15,Money pickup,use,Alex +$300,Lab product,CASH_P16_5m21s_ALEX_+300.mov
+00:05:41;21,00:05:45;22,1.94,V17,Map switch,use,Alan to Shawn,From Key Lento to the swamp at Gullet Marsh,SWITCH_T2_5m42s_ALAN-to-SHAWN.mov
+00:05:41;23,00:05:45;24,0.97,V15,Money pickup,spare,Alan +$20,Spare: the map switch to Shawn starts here,CASH_P17_5m41s_ALAN_+20.mov
+00:06:01;19,00:06:05;20,1.23,V15,Money pickup,use,Shawn +$39,Burnt cabin cash,CASH_P18_6m01s_SHAWN_+39.mov
+00:06:07;20,00:06:11;21,1.23,V15,Money pickup,spare,Shawn +$56,Spare: only 6 seconds from the +$39 pickup,CASH_P19_6m07s_SHAWN_+56.mov
+00:06:17;08,00:06:21;09,2.37,V14,Money ladder,use,Shawn goes 4th to 2nd,Where the money puts them,ML07_SHAWN_6m17s_4th-to-2nd.mov
+00:06:17;20,00:06:21;21,0.53,V15,Money pickup,use,Shawn +$400,Find in the ashes,CASH_P20_6m17s_SHAWN_+400.mov
+00:06:40;02,00:06:44;03,0.97,V15,Money pickup,use,Alan +$150,Music room cash,CASH_P21_6m40s_ALAN_+150.mov
+00:06:40;25,00:06:44;26,2.84,V14,Money ladder,spare,Alan stays 5th,Spare: the +$150 pickup already shows this money,ML08_ALAN_6m41s_stays-5th.mov
+00:07:09;18,00:07:13;19,3.20,V14,Money ladder,use,Everyone drops to $0,Resets every total after the fire,ML09_EVERYONE_7m09s_wiped-to-0.mov
+00:07:42;07,00:07:46;08,5.41,V11,Full-screen map,use,Challenge 2: the military base,Shows how far the military base is and what’s at stake,MAP_M2_7m42s_CHALLENGE-2_Air-base.mov
+00:07:47;19,00:07:51;20,4.04,V11,Drone shot,use,Challenge 2: the military base,Lay over. Everyone sprints for the jets,DRONE_D2_7m47s_Military-base.mov
+00:08:05;18,00:08:09;19,0.50,V17,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
+00:08:26;20,00:08:30;21,0.50,V17,Icon swipe,use,Swipe to Logan,Quick change of player,SWIPE_LOGAN.mov
+00:08:50;23,00:08:54;24,2.00,V14,Money ladder,use,Logan goes 2nd to 6th,Where the money puts them,ML10_LOGAN_8m51s_2nd-to-6th.mov
+00:09:07;21,00:09:11;22,2.24,V14,Money ladder,use,Alan goes 2nd to 6th,Where the money puts them,ML10a_ALAN_9m08s_2nd-to-6th.mov
+00:09:10;18,00:09:14;19,3.10,V14,Placement,use,Shawn gets the first jet,"The first name goes up, and five players are left chasing four safe spots",PLACE_C2A_9m11s_SHAWN_1st.mov
+00:09:30;05,00:09:34;06,3.04,V14,Money ladder,spare,Kat goes 2nd to 6th,Spare: only 4 seconds before the next money loss ladder,ML10b_KAT_9m30s_2nd-to-6th.mov
+00:09:37;20,00:09:41;21,3.00,V14,Money ladder,use,Alex goes 1st to 6th,Where the money puts them,ML10c_ALEX_9m38s_1st-to-6th.mov
+00:09:59;05,00:10:03;06,2.20,V14,Money ladder,use,Logan goes 1st to 6th,Where the money puts them,ML10d_LOGAN_9m59s_1st-to-6th.mov
+00:10:17;25,00:10:21;26,4.00,V14,Placement,use,"Final: Kat 5th, Logan last","Kat gets away, which leaves Logan last and out",PLACE_C2B_10m18s_FINAL_Kat-5th_Logan-last.mov
+00:10:24;02,00:10:28;03,2.10,V16,Elimination,use,Big X on Logan,Lands on the person,EL2_LOGAN_10m24s_big-X.mov
+00:10:26;04,00:10:30;05,5.84,V11,Full-screen map,use,Chapter 2: Port Gellhorn,Unlocks Port Gellhorn and shows where all five are,MAP_M3_10m26s_CHAPTER-2_Port-Gellhorn.mov
+00:10:26;13,00:10:30;14,3.14,V16,Elimination,spare,Logan knocked off the ladder,Spare: covers the start of the Chapter 2 map,EL2_LOGAN_10m27s_ladder.mov
+00:10:31;29,00:10:36;00,4.04,V11,Drone shot (insert),use,Chapter 2: Port Gellhorn,Insert. Goes straight after the Chapter 2 map,DRONE_D3_10m32s_Port-Gellhorn.mov
+00:10:37;06,00:10:45;08,3.70,V15,Money pickup,use,Shawn +$274,Thrift store hold-up,CASH_P22_10m37s_SHAWN_+274.mov
+00:10:38;27,00:10:46;29,2.44,V14,Money ladder,spare,Shawn goes 2nd to 1st,Spare: the +$274 pickup already shows this money,ML11_SHAWN_10m39s_2nd-to-1st.mov
+00:10:46;27,00:10:54;29,2.57,V14,Money ladder,spare,Tanner goes 4th to 1st,Spare: runs into the switch to Alan,ML12_TANNER_10m47s_4th-to-1st.mov
+00:10:47;06,00:10:55;08,1.27,V15,Money pickup,use,Tanner +$500,Paid 500,CASH_P23_10m47s_TANNER_+500.mov
+00:10:48;14,00:10:56;16,1.94,V17,Map switch,use,Tanner to Alan,From Kyle’s farm to The Thirsty Wolf biker bar,SWITCH_T3_10m49s_TANNER-to-ALAN.mov
+00:11:01;27,00:11:09;29,1.87,V15,Money pickup,use,Alan +$220,Bar till,CASH_P24_11m01s_ALAN_+220.mov
+00:11:03;26,00:11:11;28,3.34,V15,Money pickup,use,"Alan +$4,400",Crystal on the table,CASH_P25_11m03s_ALAN_+4400.mov
+00:11:08;13,00:11:16;15,2.57,V15,Money pickup,spare,Alan +$298,"Spare: only 5 seconds from the +$4,400 pickup",CASH_P26_11m08s_ALAN_+298.mov
+00:11:17;07,00:11:25;09,3.00,V14,Money ladder,use,Alan goes 5th to 1st,Where the money puts them,ML13_ALAN_11m17s_5th-to-1st.mov
+00:11:31;24,00:11:39;26,1.23,V15,Money pickup,spare,Tanner +$38,Spare: a small amount next to the bigger ones,CASH_P27_11m31s_TANNER_+38.mov
+00:11:34;24,00:11:42;26,0.50,V17,Icon swipe,use,Swipe to Shawn,Quick change of player,SWIPE_SHAWN.mov
+00:11:53;28,00:12:02;02,3.97,V17,Unlock,use,Tanner unlocks Moses,Tanner can sell stolen cars,MAP_U2_11m53s_UNLOCK_Moses-the-car-dealer.mov
+00:12:04;01,00:12:12;03,1.47,V15,Money pickup,use,"Tanner +$1,400",'95 Hellion sold,CASH_P28_12m04s_TANNER_+1400.mov
+00:12:13;29,00:12:22;01,2.50,V14,Money ladder,spare,Tanner stays 2nd,"Spare: only 10 seconds from the +$1,400 pickup",ML14_TANNER_12m14s_stays-2nd.mov
+00:12:14;26,00:12:22;28,1.23,V15,Money pickup,spare,"Tanner +$1,400",Spare: only 10 seconds from the +$420 pickup,CASH_P29_12m14s_TANNER_+1400.mov
+00:12:24;24,00:12:32;26,3.07,V15,Money pickup,use,Alan +$420,Pawn shop jewelry,CASH_P30_12m24s_ALAN_+420.mov
+00:12:31;17,00:12:39;19,1.90,V15,Money pickup,spare,Alan +$172,Spare: only 7 seconds from the +$420 pickup,CASH_P31_12m31s_ALAN_+172.mov
+00:12:36;04,00:12:44;06,3.00,V15,Money pickup,spare,Alan +$610,Spare: only 11 seconds from the +$420 pickup,CASH_P32_12m36s_ALAN_+610.mov
+00:12:47;15,00:12:55;17,4.04,V15,Money pickup,use,"Alan +$1,665",Pawn shop safe,CASH_P33_12m47s_ALAN_+1665.mov
+00:13:05;08,00:13:13;10,3.00,V14,Money ladder,use,Alan stays 1st,Where the money puts them,ML15_ALAN_13m05s_stays-1st.mov
+00:13:13;28,00:13:22;00,1.94,V17,Map switch,use,Alan to Tanner,From the pawn shop in Port Gellhorn to Moses’ next car,SWITCH_T4_13m14s_ALAN-to-TANNER.mov
+00:13:34;28,00:13:43;00,1.40,V15,Money pickup,use,"Tanner +$1,500",'85 Futo sold,CASH_P34_13m34s_TANNER_+1500.mov
+00:13:46;07,00:13:54;09,2.07,V14,Money ladder,spare,Tanner stays 2nd,"Spare: only 11 seconds from the +$1,500 pickup",ML16_TANNER_13m46s_stays-2nd.mov
+00:13:46;27,00:13:54;29,1.17,V15,Money pickup,spare,"Tanner +$1,500","Spare: only 12 seconds from the +$1,500 pickup",CASH_P35_13m46s_TANNER_+1500.mov
+00:13:53;15,00:14:01;19,1.03,V15,Money pickup,spare,Alan +$89,"Spare: only 6 seconds from the +$5,250 pickup",CASH_P36_13m53s_ALAN_+89.mov
+00:13:57;20,00:14:05;24,1.03,V15,Money pickup,spare,Alan +$293,"Spare: only 2 seconds from the +$5,250 pickup",CASH_P37_13m57s_ALAN_+293.mov
+00:13:59;14,00:14:07;18,4.00,V15,Money pickup,use,"Alan +$5,250",Pills on the desk,CASH_P38_13m59s_ALAN_+5250.mov
+00:14:05;04,00:14:13;06,3.50,V15,Money pickup,spare,"Alan +$3,000","Spare: only 6 seconds from the +$5,250 pickup",CASH_P39_14m05s_ALAN_+3000.mov
+00:14:10;04,00:14:18;06,2.24,V15,Money pickup,spare,"Alan +$1,800","Spare: only 4 seconds from the +$9,450 pickup",CASH_P40_14m10s_ALAN_+1800.mov
+00:14:14;09,00:14:22;11,8.84,V15,Money pickup,use,"Alan +$9,450",The pill table,CASH_P41_14m14s_ALAN_+9450.mov
+00:14:32;02,00:14:40;04,2.74,V15,Money pickup,use,"Alan +$5,435",Stash house safe,CASH_P42_14m32s_ALAN_+5435.mov
+00:14:33;01,00:14:41;03,3.00,V14,Money ladder,use,Alan stays 1st,Where the money puts them,ML17_ALAN_14m33s_stays-1st.mov
+00:14:36;12,00:14:44;14,6.01,V11,Full-screen map,use,Challenge 3: six stars,Explains the six star rules over the empty gap,MAP_M9_14m36s_CHALLENGE-3_Six-stars.mov
+00:15:14;02,00:15:22;04,1.94,V17,Map switch,use,Alan to Kat,From sea to the speedway in Hamlet,SWITCH_T5_15m15s_ALAN-to-KAT.mov
+00:15:44;09,00:15:52;11,0.50,V17,Icon swipe,use,Swipe to Tanner,Quick change of player,SWIPE_TANNER.mov
+00:16:11;28,00:16:20;00,0.50,V17,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
+00:16:34;02,00:16:42;04,3.17,V14,Placement,use,Kat is wasted first,Four left alive,PLACE_C3A_16m34s_KAT_5th.mov
+00:16:44;26,00:16:52;28,0.50,V17,Icon swipe,use,Swipe to Tanner,Quick change of player,SWIPE_TANNER.mov
+00:17:03;12,00:17:11;14,2.94,V14,Placement,spare,Alan is wasted,Spare: the next placement ladder is 24 seconds later and says more,PLACE_C3B_17m03s_ALAN_4th.mov
+00:17:06;07,00:17:14;09,1.94,V17,Map switch,use,Shawn to Alex,From Key Lento to the military base on Goose Key,SWITCH_T6_17m07s_SHAWN-to-ALEX.mov
+00:17:19;10,00:17:27;12,0.50,V17,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
+00:17:30;02,00:17:38;04,3.30,V14,Placement,use,"Alex is wasted, two left",Down to Shawn against Tanner,PLACE_C3C_17m30s_ALEX_3rd_final-two.mov
+00:17:59;00,00:18:07;04,0.50,V17,Icon swipe,use,Swipe to Shawn,Quick change of player,SWIPE_SHAWN.mov
+00:18:07;12,00:18:15;14,4.87,V14,Placement,use,Final: Tanner wins,"Shawn is wasted, so Tanner gets to vote someone out",PLACE_C3D_18m07s_FINAL_Tanner-wins.mov
+00:18:41;24,00:18:49;26,2.10,V16,Elimination,use,Big X on Shawn,Lands on the person,EL3_SHAWN_18m41s_big-X.mov
+00:19:01;10,00:19:09;12,7.14,V11,Full-screen map,use,Chapter 3: Vice City,Unlocks Vice City and shows where all four are,MAP_M4_19m01s_CHAPTER-3_Vice-City.mov
+00:19:01;15,00:19:09;17,3.14,V16,Elimination,spare,Shawn knocked off the ladder,Spare: covers the title of the Chapter 3 map,EL3_SHAWN_19m02s_ladder.mov
+00:19:08;14,00:19:16;16,4.04,V11,Drone shot (insert),use,Chapter 3: Vice City,Insert. Goes straight after the Chapter 3 map,DRONE_D4_19m08s_Beach-city.mov
+00:19:18;01,00:19:30;04,1.94,V17,Map switch,use,Alan to Kat,From the jewelry store in Vice City to Port Gellhorn,SWITCH_T7_19m18s_ALAN-to-KAT.mov
+00:19:23;02,00:19:35;05,1.40,V15,Money pickup,use,"Kat +$1,300",Van sold to Moses,CASH_P43_19m23s_KAT_+1300.mov
+00:19:27;18,00:19:39;21,2.94,V14,Money ladder,spare,Alex goes 4th to 2nd,"Spare: the +$7,135 pickup already shows this money",ML18_ALEX_19m27s_4th-to-2nd.mov
+00:19:28;01,00:19:40;04,2.64,V15,Money pickup,use,"Alex +$7,135",Office safe,CASH_P44_19m28s_ALEX_+7135.mov
+00:19:31;16,00:19:43;19,1.27,V15,Money pickup,use,"Tanner +$1,500",2nd in the race,CASH_P45_19m31s_TANNER_+1500.mov
+00:19:34;24,00:19:46;27,3.14,V15,Money pickup,use,"Alan +$23,940",Vault bills,CASH_P46_19m34s_ALAN_+23940.mov
+00:19:38;00,00:19:50;03,0.50,V17,Icon swipe,use,Swipe to Tanner,Quick change of player,SWIPE_TANNER.mov
+00:19:41;18,00:19:53;21,1.33,V15,Money pickup,spare,Tanner +$750,"Spare: only 6 seconds from the +$21,250 pickup",CASH_P47_19m41s_TANNER_+750.mov
+00:19:47;11,00:19:59;14,2.97,V14,Money ladder,spare,Kat goes 4th to 2nd,"Spare: the +$21,250 pickup already shows this money",ML20_KAT_19m47s_4th-to-2nd.mov
+00:19:47;18,00:19:59;21,1.53,V15,Money pickup,use,"Kat +$21,250",Kat gets paid,CASH_P48_19m47s_KAT_+21250.mov
+00:19:55;20,00:20:07;23,1.77,V15,Money pickup,use,"Alex +$3,080",Bank counter,CASH_P49_19m55s_ALEX_+3080.mov
+00:19:57;08,00:20:09;11,2.97,V14,Money ladder,spare,Alex stays 3rd,"Spare: the +$3,080 pickup already shows this money",ML21_ALEX_19m57s_stays-3rd.mov
+00:19:59;08,00:20:11;11,1.10,V15,Money pickup,spare,"Alex +$2,700","Spare: only 2 seconds from the +$4,500 pickup",CASH_P50_19m59s_ALEX_+2700.mov
+00:20:01;12,00:20:13;15,1.53,V15,Money pickup,use,"Tanner +$4,500",1st in the race,CASH_P51_20m01s_TANNER_+4500.mov
+00:20:14;16,00:20:26;19,1.53,V15,Money pickup,use,"Alan +$1,000,000","One bag, one million",CASH_P52_20m14s_ALAN_+1000000.mov
+00:20:18;23,00:20:30;26,1.47,V15,Money pickup,use,"Alan +$2,000,000",Second bag,CASH_P53_20m18s_ALAN_+2000000.mov
+00:20:21;04,00:20:33;07,1.60,V15,Money pickup,use,"Alan +$120,000",What Alan really gets,CASH_P54_20m21s_ALAN_+120000.mov
+00:20:21;16,00:20:33;19,2.97,V14,Money ladder,use,Alan stays 1st,Where the money puts them,ML22_ALAN_20m21s_stays-1st.mov
+00:20:25;17,00:20:37;20,5.07,V11,Full-screen map,use,Challenge 4: the myth hunt,Shows the myths and who goes where first,MAP_M5_20m25s_CHALLENGE-4_Myth-hunt.mov
+00:20:32;17,00:20:44;20,4.10,V17,Unlock,spare,Alan unlocks Crab Island,Spare: the Challenge 4 map flies to the same island 2 seconds earlier,MAP_U3_20m32s_UNLOCK_Crab-Island.mov
+00:20:36;20,00:20:48;23,4.04,V11,Drone shot (insert),use,Challenge 4: Crab Island,Insert. Alan heads for the lab by boat,DRONE_D5_20m36s_Crab-Island-lab.mov
+00:21:08;26,00:21:25;00,1.94,V17,Map switch,use,Alex to Kat,"From the swamp, looking for Bigfoot to Abismo Key",SWITCH_T8_21m09s_ALEX-to-KAT.mov
+00:21:54;03,00:22:10;09,0.50,V17,Icon swipe,use,Swipe to Tanner,Quick change of player,SWIPE_TANNER.mov
+00:22:13;11,00:22:29;15,0.50,V17,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
+00:22:17;06,00:22:33;10,3.30,V14,Placement,use,Tanner’s first myth,Everyone is on the board. Tanner ties Alan and Kat,PLACE_C4A_22m17s_TANNER_first-myth.mov
+00:22:38;04,00:22:54;08,0.50,V17,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
+00:23:40;04,00:23:56;08,2.94,V14,Placement,use,Alex busts a 4th myth,Alex pulls clear while Kat and Tanner are level at the bottom,PLACE_C4B_23m40s_ALEX_4-myths.mov
+00:23:43;03,00:23:59;07,1.94,V17,Map switch,spare,Alex to Alan,Spare: only 28 seconds before the next map switch,SWITCH_T9_23m44s_ALEX-to-ALAN.mov
+00:24:11;01,00:24:27;05,1.94,V17,Map switch,use,Alan to Tanner,From the cruise ship at Port Vice City to the secret bunker south of Hamlet,SWITCH_T10_24m11s_ALAN-to-TANNER.mov
+00:24:48;12,00:25:04;18,4.50,V14,Placement,use,Final score: Kat is last,For the “SCORE GRAPHIC” note. Tanner gets a second myth and Kat drops to last,PLACE_C4C_24m48s_FINAL_Kat-last.mov
+00:25:10;04,00:25:26;08,2.10,V16,Elimination,use,Big X on Kat,Lands on the person,EL4_KAT_25m10s_big-X.mov
+00:25:12;05,00:25:28;09,3.14,V16,Elimination,spare,Kat knocked off the ladder,Spare: covers the lock on the Chapter 4 map,EL4_KAT_25m12s_ladder.mov
+00:25:12;08,00:25:28;12,11.88,V11,Full-screen map,use,Chapter 4: all of Leonida,Unlocks the rest of the map and the last three jobs,MAP_M6_25m12s_CHAPTER-4_All-of-Leonida.mov
+00:25:26;20,00:25:42;24,3.47,V17,Unlock,spare,Tanner unlocks Yasmani,Spare: only 2.5 seconds after the Chapter 4 map,MAP_U4_25m26s_UNLOCK_Yasmani-the-fence.mov
+00:25:36;19,00:25:52;23,2.97,V14,Money ladder,use,Tanner goes 3rd to 2nd,Where the money puts them,ML23_TANNER_25m37s_3rd-to-2nd.mov
+00:25:37;02,00:25:53;06,1.33,V15,Money pickup,use,"Tanner +$15,000",Necklace sold,CASH_P55_25m37s_TANNER_+15000.mov
+00:25:42;08,00:25:58;12,1.87,V15,Money pickup,use,"Alan +$14,580",One last safe,CASH_P56_25m42s_ALAN_+14580.mov
+00:25:44;27,00:26:01;03,1.94,V17,Map switch,spare,Alan to Alex,"Spare: the Chapter 4 map has just shown the same two spots, so a quick swipe does it",SWITCH_T11_25m45s_ALAN-to-ALEX.mov
+00:25:45;19,00:26:01;25,0.50,V17,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
+00:25:50;13,00:26:06;19,3.24,V15,Money pickup,use,"Alex +$10,800",Armored truck,CASH_P57_25m50s_ALEX_+10800.mov
+00:25:50;28,00:26:07;04,2.70,V14,Money ladder,spare,Alex stays 3rd,"Spare: the +$10,800 pickup already shows this money",ML24_ALEX_25m51s_stays-3rd.mov
+00:25:57;07,00:26:13;13,8.94,V11,Full-screen map,use,Challenge 5: the longest race,"Shows the start, the finish and the distance",MAP_M7_25m57s_CHALLENGE-5_Longest-race.mov
+00:26:11;16,00:26:27;20,138.40,V13,Race panel,use,Live race progress,Shows who’s winning the race the whole way,MAP_M8_26m11s_RACE_Live-progress.mov
+00:26:29;14,00:26:45;18,0.50,V17,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
+00:26:41;21,00:26:57;25,4.04,V11,Drone shot,use,Challenge 5: the longest race,"Lay over. Alan’s green car, Tanner’s black jet ski and Alex’s white floatplane side by side, matching the vehicles in the cut",DRONE_D6_26m41s_Longest-race.mov
+00:27:02;23,00:27:18;27,0.50,V17,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
+00:27:44;02,00:28:00;08,0.50,V17,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
+00:28:10;15,00:28:26;19,3.74,V14,Placement,spare,Alex finishes 1st,Spare: the final ladder is 16 seconds later and shows it too,PLACE_C5A_28m10s_ALEX_1st.mov
+00:28:29;20,00:28:45;24,2.50,V16,Elimination,spare,Tanner knocked off the ladder,Spare: the Challenge 5 placement ladder already shows Tanner going out,EL5_TANNER_28m30s_ladder.mov
+00:28:30;04,00:28:46;08,4.57,V14,Placement,use,Final: Tanner is out,"Alan takes 2nd and Tanner is out, just as the big X lands",PLACE_C5B_28m30s_FINAL_Tanner-last.mov
+00:28:32;01,00:28:48;05,2.10,V16,Elimination,use,Big X on Tanner,Lands on the person,EL5_TANNER_28m32s_big-X.mov
+00:28:35;17,00:28:51;21,5.64,V14,Money ladder,use,The final numbers,Who has what before the finale,ML25_EVERYONE_28m35s_final-numbers.mov
+00:29:34;08,00:29:50;12,0.50,V17,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
+00:30:15;07,00:30:31;11,3.37,V14,Placement,use,Alex gets ahead,The first check on who’s winning the finale,PLACE_F1_30m15s_ALEX_ahead.mov
+00:30:54;29,00:31:11;05,0.50,V17,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
+00:31:50;18,00:32:06;24,3.24,V14,Placement,use,Alan catches up,They’re level,PLACE_F2_31m51s_ALAN_catches-up.mov
+00:32:46;27,00:33:03;03,0.50,V17,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
+00:33:18;23,00:33:34;27,0.50,V17,Icon swipe,use,Swipe to Alex,Quick change of player,SWIPE_ALEX.mov
+00:33:34;01,00:33:50;05,3.17,V14,Placement,spare,"Still tied, same mission",Spare: nothing has changed since the last one,PLACE_F3_33m34s_TIED_same-mission.mov
+00:33:53;17,00:34:09;23,3.57,V14,Placement,use,Alex pulls ahead,Breaks the tie before the last stretch,PLACE_F4_33m53s_ALEX_pulls-ahead.mov
+00:34:17;25,00:34:33;29,0.50,V17,Icon swipe,use,Swipe to Alan,Quick change of player,SWIPE_ALAN.mov
+00:35:31;06,00:35:47;10,4.27,V14,Placement,use,Final: Alan finishes first,Alan is done while Alex is still playing,PLACE_F5_35m31s_FINAL_Alan-finishes-first.mov

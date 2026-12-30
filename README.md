@@ -9,7 +9,10 @@ Drop-in graphics for the full GTA6 Trapped cut. Guide: https://majieddd.github.i
 - **Transitions:** 11 map switches and 7 icon swipes for changing player, plus notes on how other channels do it.
 - **Drone AI Shots:** seven original AI-generated aerials matched to the real areas, with player pins on a separate layer. They are not GTA 6 footage.
 - **Master Timeline:** where every graphic goes, with start times and spacing.
+- **Editor’s Download:** every graphic already placed, video from V11 up and sound from A19 up. Either a Premiere timeline file or one full-length transparent video per layer.
 
 The full-quality ProRes files are in [Releases](https://github.com/majieddd/beatgta6graphics/releases).
+
+**Updated 29 December 2026:** the transparent files were re-made to fix the black bars in Premiere. If you downloaded any before then, download them again and replace the old ones.
 
 Map data from [gtadb.org](https://gtadb.org/) contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), simplified and restyled.
