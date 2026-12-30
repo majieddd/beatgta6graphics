@@ -2,6 +2,7 @@
 
 Drop-in graphics for the full GTA6 Trapped cut. Guide: https://majieddd.github.io/beatgta6graphics/
 
+- **Master Edit:** the full 36:28 video with every graphic, map and drone shot edited in, and a list that jumps to each one.
 - **Money Ladders:** 28 money ladders and 10 elimination graphics.
 - **Placement:** 19 placement ladders for the five challenges and the finale.
 - **Money Pickups:** 55 bursts that show the amount over the player when they get paid, plus a blank one.
